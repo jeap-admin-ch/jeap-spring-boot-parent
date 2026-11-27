@@ -1,5 +1,11 @@
 # Changelog
 
+## [41.45.0] - 2026-11-30
+
+### Changed
+- Add jeap-spring-boot-security-client-starter as managed dependency
+- Update jEAP Spring Boot Starters from 25.35.0 to 25.36.0, which fixes Vault startup in RHOS database migration jobs
+
 ## [41.44.0] - 2026-11-25
 
 ### Changed
