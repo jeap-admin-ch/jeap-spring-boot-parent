@@ -17,6 +17,8 @@ VERSIONS_PLUGIN="org.codehaus.mojo:versions-maven-plugin:2.21.0"
 # They are only removed from the test JVMs: the rest of the build (npm ci, Angular font
 # inlining, ...) needs the proxy to reach the internet.
 TEST_JVM_EXCLUDED_ENV_VARS="http_proxy,HTTP_PROXY,https_proxy,HTTPS_PROXY"
+# Playwright downloads its browsers from within the test JVMs. It also reads all_proxy, which
+# neither the AWS SDK nor the JVM do, so the proxy is handed to it that way (see export_all_proxy).
 
 REPO_NAME=""
 PARENT_VERSION=""
@@ -162,6 +164,13 @@ print_npm_debug_log() {
     tail -n 40 "${latest_log}"
 }
 
+# Exports all_proxy from the generic proxy env vars, unless already set.
+export_all_proxy() {
+    [[ -z "${all_proxy:-}${ALL_PROXY:-}" ]] || return 0
+    local proxy="${https_proxy:-${HTTPS_PROXY:-${http_proxy:-${HTTP_PROXY:-}}}}"
+    [[ -z "${proxy}" ]] || export all_proxy="${proxy}"
+}
+
 main() {
     parse_args "$@"
 
@@ -174,6 +183,7 @@ main() {
     export MAVEN_USER_HOME="${WORK_DIR}/${REPO_NAME}/.m2"
     export MAVEN_OPTS="${MAVEN_OPTS:--Xms1G -Xmx2G -XX:MaxMetaspaceSize=1G -Dorg.slf4j.simpleLogger.log.org.apache.maven.cli.transfer.Slf4jMavenTransferListener=warn}"
 
+    export_all_proxy
     ensure_known_hosts
     checkout_repo
     cd "${WORK_DIR}/${REPO_NAME}"

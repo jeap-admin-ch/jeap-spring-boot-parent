@@ -18,7 +18,7 @@ setup() {
     export KEYSCAN_LOG="${BATS_TEST_TMPDIR}/keyscan.log"
     export MVNW_LOG="${BATS_TEST_TMPDIR}/mvnw.log"
     export MVNW_STUB="${BATS_TEST_TMPDIR}/mvnw-stub"
-    unset MAVEN_OPTS MAVEN_USER_HOME http_proxy HTTP_PROXY https_proxy HTTPS_PROXY npm_config_cache
+    unset MAVEN_OPTS MAVEN_USER_HOME http_proxy HTTP_PROXY https_proxy HTTPS_PROXY npm_config_cache all_proxy ALL_PROXY
 
     # git stub: records all arguments; on "clone" creates the target directory
     # (last argument) containing the recording mvnw stub. Fails when
@@ -45,7 +45,7 @@ EOF
     # MAVEN_USER_HOME. Fails when the arguments match MVNW_FAIL_ON.
     cat > "${MVNW_STUB}" <<'EOF'
 #!/bin/bash
-echo "MAVEN_USER_HOME=${MAVEN_USER_HOME:-} proxies=${http_proxy:-}${HTTP_PROXY:-}${https_proxy:-}${HTTPS_PROXY:-} $*" >> "${MVNW_LOG}"
+echo "MAVEN_USER_HOME=${MAVEN_USER_HOME:-} proxies=${http_proxy:-}${HTTP_PROXY:-}${https_proxy:-}${HTTPS_PROXY:-} all_proxy=${all_proxy:-}${ALL_PROXY:-} $*" >> "${MVNW_LOG}"
 if [[ -n "${MVNW_FAIL_ON:-}" && "$*" == *"${MVNW_FAIL_ON}"* ]]; then
     exit 1
 fi
@@ -202,7 +202,7 @@ run_script() {
     export HTTPS_PROXY="http://secure-proxy.example.com:8443"
     run_script -w "${WORK_DIR}" jeap-oauth-mock-server 1.2.3
     [ "$status" -eq 0 ]
-    [ "$(grep -c "proxies=http://proxy.example.com:8080http://secure-proxy.example.com:8443 " "${MVNW_LOG}")" -eq 2 ]
+    [ "$(grep -c "proxies=http://proxy.example.com:8080http://secure-proxy.example.com:8443 all_proxy=http://secure-proxy.example.com:8443 " "${MVNW_LOG}")" -eq 2 ]
 }
 
 @test "excludes the proxy env vars from the forked test JVMs" {
@@ -212,6 +212,27 @@ run_script() {
     verify_line="$(grep -- "-B verify" "${MVNW_LOG}")"
     [[ "${verify_line}" == *"-Dsurefire.excludedEnvironmentVariables=http_proxy,HTTP_PROXY,https_proxy,HTTPS_PROXY"* ]]
     [[ "${verify_line}" == *"-Dfailsafe.excludedEnvironmentVariables=http_proxy,HTTP_PROXY,https_proxy,HTTPS_PROXY"* ]]
+}
+
+@test "uses the http proxy as all_proxy when no https proxy is set" {
+    export HTTP_PROXY="http://proxy.example.com:8080"
+    run_script -w "${WORK_DIR}" jeap-oauth-mock-server 1.2.3
+    [ "$status" -eq 0 ]
+    [ "$(grep -c "all_proxy=http://proxy.example.com:8080 " "${MVNW_LOG}")" -eq 2 ]
+}
+
+@test "does not override an existing all_proxy" {
+    export https_proxy="http://proxy.example.com:8080"
+    export ALL_PROXY="http://all-proxy.example.com:3128"
+    run_script -w "${WORK_DIR}" jeap-oauth-mock-server 1.2.3
+    [ "$status" -eq 0 ]
+    [ "$(grep -c "all_proxy=http://all-proxy.example.com:3128 " "${MVNW_LOG}")" -eq 2 ]
+}
+
+@test "sets no all_proxy when no proxy is configured" {
+    run_script -w "${WORK_DIR}" jeap-oauth-mock-server 1.2.3
+    [ "$status" -eq 0 ]
+    [ "$(grep -c "proxies= all_proxy= " "${MVNW_LOG}")" -eq 2 ]
 }
 
 @test "fails and skips verify when the parent version update fails" {
