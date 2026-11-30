@@ -39,11 +39,13 @@ pipeline {
                     docker.runInContainer('-v /var/run/docker.sock:/var/run/docker.sock', [:]) {
                         sshagent(['bitbucketCredentials']) {
                             Maven maven = new Maven(new Config([:]), new Git(this), this)
-                            maven.setup() // writes ${WORKSPACE}/settings.xml (Nexus mirror + credentials)
+                            // writes ${WORKSPACE}/settings.xml and ${WORKSPACE}/.npmrc (Nexus mirrors + credentials)
+                            maven.setup()
                             sh label: "Verify ${params.REPO_NAME} with parent ${params.PARENT_VERSION}",
                                script: "ci/verify-dependent-repo.sh " +
                                        "--work-dir '${WORKSPACE}/dependent-repos' " +
                                        "--settings '${WORKSPACE}/settings.xml' " +
+                                       "--npmrc '${WORKSPACE}/.npmrc' " +
                                        "--branch '${params.REPO_BRANCH}' " +
                                        "'${params.REPO_NAME}' '${params.PARENT_VERSION}'"
                         }

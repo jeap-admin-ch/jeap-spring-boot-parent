@@ -25,6 +25,7 @@ PARENT_VERSION=""
 BRANCH="master"
 WORK_DIR="./dependent-repos"
 SETTINGS_FILE=""
+NPMRC_FILE=""
 GIT_BASE_URL="${DEFAULT_GIT_BASE_URL}"
 
 usage() {
@@ -42,6 +43,9 @@ Options:
   -b, --branch <branch>       Branch to check out (default: ${BRANCH})
   -w, --work-dir <dir>        Directory to clone into (default: ${WORK_DIR})
   -s, --settings <file>       Maven settings.xml passed to mvnw (default: none)
+  -n, --npmrc <file>          npm config file (e.g. with the Nexus npm mirror and its credentials).
+                              Its registry replaces the repository's own npm registry, so npm
+                              does not depend on the internet proxy (default: none)
   -g, --git-base-url <url>    Clone base URL (default: ${DEFAULT_GIT_BASE_URL})
   -h, --help                  Show this help
 EOF
@@ -75,6 +79,11 @@ parse_args() {
                 SETTINGS_FILE="$2"
                 shift 2
                 ;;
+            -n|--npmrc)
+                [[ $# -ge 2 ]] || fail "Option $1 requires an argument"
+                NPMRC_FILE="$2"
+                shift 2
+                ;;
             -g|--git-base-url)
                 [[ $# -ge 2 ]] || fail "Option $1 requires an argument"
                 GIT_BASE_URL="$2"
@@ -104,6 +113,9 @@ parse_args() {
 
     if [[ -n "${SETTINGS_FILE}" && ! -f "${SETTINGS_FILE}" ]]; then
         fail "Maven settings file not found: ${SETTINGS_FILE}"
+    fi
+    if [[ -n "${NPMRC_FILE}" && ! -f "${NPMRC_FILE}" ]]; then
+        fail "npm config file not found: ${NPMRC_FILE}"
     fi
 }
 
@@ -164,6 +176,27 @@ print_npm_debug_log() {
     tail -n 40 "${latest_log}"
 }
 
+# Points npm at the registry of the given npm config file instead of the registry configured
+# by the repository (usually registry.npmjs.org, reachable only through the unreliable internet
+# proxy). npm_config_registry overrides the repository's .npmrc, and npm rewrites the
+# registry.npmjs.org URLs in package-lock.json to it (replace-registry-host defaults to npmjs).
+configure_npm_registry() {
+    [[ -n "${NPMRC_FILE}" ]] || return 0
+    local registry registry_host existing_no_proxy
+    registry="$(sed -n 's/^registry=//p' "${NPMRC_FILE}" | head -n 1 | tr -d '[:space:]')"
+    [[ -n "${registry}" ]] || fail "No registry configured in npm config file: ${NPMRC_FILE}"
+    registry_host="$(sed -E 's#^[a-z]+://([^/:]+).*#\1#' <<< "${registry}")"
+    existing_no_proxy="${no_proxy:-${NO_PROXY:-}}"
+
+    log "Using npm registry ${registry}"
+    export npm_config_userconfig="${NPMRC_FILE}"
+    export npm_config_registry="${registry}"
+    # The registry is internal, it must not be accessed through the internet proxy
+    export npm_config_noproxy="${existing_no_proxy:+${existing_no_proxy},}${registry_host}"
+    # The audit endpoint is not needed to verify the build and would go to registry.npmjs.org
+    export npm_config_audit=false
+}
+
 # Exports all_proxy from the generic proxy env vars, unless already set.
 export_all_proxy() {
     [[ -z "${all_proxy:-}${ALL_PROXY:-}" ]] || return 0
@@ -184,6 +217,7 @@ main() {
     export MAVEN_OPTS="${MAVEN_OPTS:--Xms1G -Xmx2G -XX:MaxMetaspaceSize=1G -Dorg.slf4j.simpleLogger.log.org.apache.maven.cli.transfer.Slf4jMavenTransferListener=warn}"
 
     export_all_proxy
+    configure_npm_registry
     ensure_known_hosts
     checkout_repo
     cd "${WORK_DIR}/${REPO_NAME}"

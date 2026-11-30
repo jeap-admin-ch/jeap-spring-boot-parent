@@ -38,7 +38,7 @@ ci/verify-dependent-repo.sh --work-dir /tmp/validation jeap-oauth-mock-server 36
 ```
 
 See `ci/verify-dependent-repo.sh --help` for the available options (branch, work directory,
-Maven settings file, clone base URL).
+Maven settings file, npm config file, clone base URL).
 
 ## Testing the script
 

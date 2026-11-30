@@ -18,7 +18,7 @@ setup() {
     export KEYSCAN_LOG="${BATS_TEST_TMPDIR}/keyscan.log"
     export MVNW_LOG="${BATS_TEST_TMPDIR}/mvnw.log"
     export MVNW_STUB="${BATS_TEST_TMPDIR}/mvnw-stub"
-    unset MAVEN_OPTS MAVEN_USER_HOME http_proxy HTTP_PROXY https_proxy HTTPS_PROXY npm_config_cache all_proxy ALL_PROXY
+    unset MAVEN_OPTS MAVEN_USER_HOME http_proxy HTTP_PROXY https_proxy HTTPS_PROXY npm_config_cache all_proxy ALL_PROXY no_proxy NO_PROXY npm_config_userconfig npm_config_registry npm_config_noproxy npm_config_audit
 
     # git stub: records all arguments; on "clone" creates the target directory
     # (last argument) containing the recording mvnw stub. Fails when
@@ -45,7 +45,7 @@ EOF
     # MAVEN_USER_HOME. Fails when the arguments match MVNW_FAIL_ON.
     cat > "${MVNW_STUB}" <<'EOF'
 #!/bin/bash
-echo "MAVEN_USER_HOME=${MAVEN_USER_HOME:-} proxies=${http_proxy:-}${HTTP_PROXY:-}${https_proxy:-}${HTTPS_PROXY:-} all_proxy=${all_proxy:-}${ALL_PROXY:-} $*" >> "${MVNW_LOG}"
+echo "MAVEN_USER_HOME=${MAVEN_USER_HOME:-} proxies=${http_proxy:-}${HTTP_PROXY:-}${https_proxy:-}${HTTPS_PROXY:-} all_proxy=${all_proxy:-}${ALL_PROXY:-} npm_userconfig=${npm_config_userconfig:-} npm_registry=${npm_config_registry:-} npm_noproxy=${npm_config_noproxy:-} npm_audit=${npm_config_audit:-} $*" >> "${MVNW_LOG}"
 if [[ -n "${MVNW_FAIL_ON:-}" && "$*" == *"${MVNW_FAIL_ON}"* ]]; then
     exit 1
 fi
@@ -233,6 +233,48 @@ run_script() {
     run_script -w "${WORK_DIR}" jeap-oauth-mock-server 1.2.3
     [ "$status" -eq 0 ]
     [ "$(grep -c "proxies= all_proxy= " "${MVNW_LOG}")" -eq 2 ]
+}
+
+@test "fails when the given npm config file does not exist" {
+    run_script -w "${WORK_DIR}" -n "${BATS_TEST_TMPDIR}/missing.npmrc" jeap-oauth-mock-server 1.2.3
+    [ "$status" -ne 0 ]
+    [[ "$output" == *"npm config file not found"* ]]
+}
+
+@test "fails when the npm config file has no registry" {
+    echo "email=jenkins@example.com" > "${BATS_TEST_TMPDIR}/.npmrc"
+    run_script -w "${WORK_DIR}" -n "${BATS_TEST_TMPDIR}/.npmrc" jeap-oauth-mock-server 1.2.3
+    [ "$status" -ne 0 ]
+    [[ "$output" == *"No registry configured in npm config file"* ]]
+}
+
+@test "uses the registry of the given npm config file without proxy and audit" {
+    printf 'registry=https://nexus.example.com/repository/npm-group/\n//nexus.example.com/repository/npm-group/:_auth=secret\n' \
+        > "${BATS_TEST_TMPDIR}/.npmrc"
+    export no_proxy="localhost,.example.org"
+    run_script -w "${WORK_DIR}" -n "${BATS_TEST_TMPDIR}/.npmrc" jeap-oauth-mock-server 1.2.3
+    [ "$status" -eq 0 ]
+    local verify_line
+    verify_line="$(grep -- "-B verify" "${MVNW_LOG}")"
+    [[ "${verify_line}" == *"npm_userconfig=${BATS_TEST_TMPDIR}/.npmrc "* ]]
+    [[ "${verify_line}" == *"npm_registry=https://nexus.example.com/repository/npm-group/ "* ]]
+    [[ "${verify_line}" == *"npm_noproxy=localhost,.example.org,nexus.example.com "* ]]
+    [[ "${verify_line}" == *"npm_audit=false "* ]]
+    [[ "$output" == *"Using npm registry https://nexus.example.com/repository/npm-group/"* ]]
+    [[ "$output" != *"secret"* ]]
+}
+
+@test "excludes only the npm registry host from the proxy when no_proxy is not set" {
+    echo "registry=https://nexus.example.com:8443/repository/npm-group/" > "${BATS_TEST_TMPDIR}/.npmrc"
+    run_script -w "${WORK_DIR}" -n "${BATS_TEST_TMPDIR}/.npmrc" jeap-oauth-mock-server 1.2.3
+    [ "$status" -eq 0 ]
+    grep -q "npm_noproxy=nexus.example.com " "${MVNW_LOG}"
+}
+
+@test "keeps the repository's npm registry by default" {
+    run_script -w "${WORK_DIR}" jeap-oauth-mock-server 1.2.3
+    [ "$status" -eq 0 ]
+    [ "$(grep -c "npm_userconfig= npm_registry= npm_noproxy= npm_audit= " "${MVNW_LOG}")" -eq 2 ]
 }
 
 @test "fails and skips verify when the parent version update fails" {
