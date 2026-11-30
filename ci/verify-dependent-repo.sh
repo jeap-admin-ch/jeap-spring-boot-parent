@@ -139,6 +139,18 @@ run_verify() {
     mvnw verify
 }
 
+# Exports npm's own proxy settings from the generic proxy env vars, unless already set.
+keep_proxy_for_npm() {
+    local http_proxy_value="${http_proxy:-${HTTP_PROXY:-}}"
+    local https_proxy_value="${https_proxy:-${HTTPS_PROXY:-${http_proxy_value}}}"
+    if [[ -n "${http_proxy_value}" && -z "${npm_config_proxy:-}" ]]; then
+        export npm_config_proxy="${http_proxy_value}"
+    fi
+    if [[ -n "${https_proxy_value}" && -z "${npm_config_https_proxy:-}" ]]; then
+        export npm_config_https_proxy="${https_proxy_value}"
+    fi
+}
+
 main() {
     parse_args "$@"
 
@@ -153,7 +165,11 @@ main() {
 
     # Proxy env vars are inherited by the forked test JVMs (the AWS SDK reads them by default)
     # and would route Testcontainers traffic to the Docker bridge IP through the proxy, which
-    # fails. The build needs no proxy: dependencies are resolved through the Nexus mirror.
+    # fails. Maven needs no proxy: dependencies are resolved through the Nexus mirror.
+    # npm however fetches from registry.npmjs.org directly (e.g. jeap-error-handling-ui) and
+    # hangs without a proxy, so the proxy is handed to npm through its own config env vars,
+    # which neither the test JVMs nor the AWS SDK read.
+    keep_proxy_for_npm
     unset http_proxy HTTP_PROXY https_proxy HTTPS_PROXY
 
     ensure_known_hosts

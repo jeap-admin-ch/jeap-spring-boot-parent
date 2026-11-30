@@ -18,7 +18,7 @@ setup() {
     export KEYSCAN_LOG="${BATS_TEST_TMPDIR}/keyscan.log"
     export MVNW_LOG="${BATS_TEST_TMPDIR}/mvnw.log"
     export MVNW_STUB="${BATS_TEST_TMPDIR}/mvnw-stub"
-    unset MAVEN_OPTS MAVEN_USER_HOME http_proxy HTTP_PROXY https_proxy HTTPS_PROXY
+    unset MAVEN_OPTS MAVEN_USER_HOME http_proxy HTTP_PROXY https_proxy HTTPS_PROXY npm_config_proxy npm_config_https_proxy
 
     # git stub: records all arguments; on "clone" creates the target directory
     # (last argument) containing the recording mvnw stub. Fails when
@@ -45,7 +45,7 @@ EOF
     # MAVEN_USER_HOME. Fails when the arguments match MVNW_FAIL_ON.
     cat > "${MVNW_STUB}" <<'EOF'
 #!/bin/bash
-echo "MAVEN_USER_HOME=${MAVEN_USER_HOME:-} proxies=${http_proxy:-}${HTTP_PROXY:-}${https_proxy:-}${HTTPS_PROXY:-} $*" >> "${MVNW_LOG}"
+echo "MAVEN_USER_HOME=${MAVEN_USER_HOME:-} proxies=${http_proxy:-}${HTTP_PROXY:-}${https_proxy:-}${HTTPS_PROXY:-} npm_proxy=${npm_config_proxy:-} npm_https_proxy=${npm_config_https_proxy:-} $*" >> "${MVNW_LOG}"
 if [[ -n "${MVNW_FAIL_ON:-}" && "$*" == *"${MVNW_FAIL_ON}"* ]]; then
     exit 1
 fi
@@ -205,6 +205,35 @@ run_script() {
     run_script -w "${WORK_DIR}" jeap-oauth-mock-server 1.2.3
     [ "$status" -eq 0 ]
     [ "$(grep -c "proxies= " "${MVNW_LOG}")" -eq 2 ]
+}
+
+@test "keeps the proxy for npm when unsetting the proxy env vars" {
+    export http_proxy="http://proxy.example.com:8080"
+    export https_proxy="http://secure-proxy.example.com:8443"
+    run_script -w "${WORK_DIR}" jeap-oauth-mock-server 1.2.3
+    [ "$status" -eq 0 ]
+    [ "$(grep -c "proxies= npm_proxy=http://proxy.example.com:8080 npm_https_proxy=http://secure-proxy.example.com:8443 " "${MVNW_LOG}")" -eq 2 ]
+}
+
+@test "uses the http proxy for npm https traffic when no https proxy is set" {
+    export HTTP_PROXY="http://proxy.example.com:8080"
+    run_script -w "${WORK_DIR}" jeap-oauth-mock-server 1.2.3
+    [ "$status" -eq 0 ]
+    grep -q "npm_https_proxy=http://proxy.example.com:8080 " "${MVNW_LOG}"
+}
+
+@test "does not override an explicit npm proxy configuration" {
+    export http_proxy="http://proxy.example.com:8080"
+    export npm_config_proxy="http://npm-proxy.example.com:3128"
+    run_script -w "${WORK_DIR}" jeap-oauth-mock-server 1.2.3
+    [ "$status" -eq 0 ]
+    grep -q "npm_proxy=http://npm-proxy.example.com:3128 " "${MVNW_LOG}"
+}
+
+@test "sets no npm proxy when no proxy is configured" {
+    run_script -w "${WORK_DIR}" jeap-oauth-mock-server 1.2.3
+    [ "$status" -eq 0 ]
+    [ "$(grep -c "npm_proxy= npm_https_proxy= " "${MVNW_LOG}")" -eq 2 ]
 }
 
 @test "fails and skips verify when the parent version update fails" {
