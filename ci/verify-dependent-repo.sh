@@ -136,7 +136,23 @@ set_parent_version() {
 
 run_verify() {
     log "Running ./mvnw verify"
-    mvnw verify
+    if ! mvnw verify; then
+        print_npm_debug_log
+        fail "./mvnw verify failed"
+    fi
+}
+
+# npm only prints the path of its debug log on failure. The log lives in the build
+# container and is gone after the job, so print its errors and its last lines.
+print_npm_debug_log() {
+    local logs_dir="${npm_config_cache:-${HOME}/.npm}/_logs"
+    local latest_log
+    latest_log="$(ls -t "${logs_dir}"/*-debug-*.log 2>/dev/null | head -n 1 || true)"
+    [[ -n "${latest_log}" ]] || return 0
+    log "Errors and warnings in the npm debug log ${latest_log}:"
+    grep -E '^[0-9]+ (error|warn) ' "${latest_log}" | tail -n 80 || true
+    log "Last lines of the npm debug log ${latest_log}:"
+    tail -n 40 "${latest_log}"
 }
 
 # Exports npm's own proxy settings from the generic proxy env vars, unless already set.

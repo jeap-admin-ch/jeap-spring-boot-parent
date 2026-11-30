@@ -18,7 +18,7 @@ setup() {
     export KEYSCAN_LOG="${BATS_TEST_TMPDIR}/keyscan.log"
     export MVNW_LOG="${BATS_TEST_TMPDIR}/mvnw.log"
     export MVNW_STUB="${BATS_TEST_TMPDIR}/mvnw-stub"
-    unset MAVEN_OPTS MAVEN_USER_HOME http_proxy HTTP_PROXY https_proxy HTTPS_PROXY npm_config_proxy npm_config_https_proxy
+    unset MAVEN_OPTS MAVEN_USER_HOME http_proxy HTTP_PROXY https_proxy HTTPS_PROXY npm_config_proxy npm_config_https_proxy npm_config_cache
 
     # git stub: records all arguments; on "clone" creates the target directory
     # (last argument) containing the recording mvnw stub. Fails when
@@ -248,6 +248,29 @@ run_script() {
     run_script -w "${WORK_DIR}" jeap-oauth-mock-server 1.2.3
     [ "$status" -ne 0 ]
     [[ "$output" != *"succeeded"* ]]
+}
+
+@test "prints the latest npm debug log when verify fails" {
+    export MVNW_FAIL_ON="verify"
+    mkdir -p "${HOME}/.npm/_logs"
+    printf '1 verbose old run\n2 error code EOLD\n' > "${HOME}/.npm/_logs/2026-01-01T00_00_00_000Z-debug-0.log"
+    touch -d '2026-01-01' "${HOME}/.npm/_logs/2026-01-01T00_00_00_000Z-debug-0.log"
+    printf '1 verbose cli npm ci\n2 http fetch GET https://registry.npmjs.org/semver\n3 error code ECONNRESET\n4 verbose exit 1\n' \
+        > "${HOME}/.npm/_logs/2026-11-30T13_41_18_782Z-debug-0.log"
+    run_script -w "${WORK_DIR}" jeap-oauth-mock-server 1.2.3
+    [ "$status" -ne 0 ]
+    [[ "$output" == *"3 error code ECONNRESET"* ]]
+    [[ "$output" == *"4 verbose exit 1"* ]]
+    [[ "$output" != *"EOLD"* ]]
+    [[ "$output" == *"./mvnw verify failed"* ]]
+}
+
+@test "fails without npm output when verify fails and there is no npm debug log" {
+    export MVNW_FAIL_ON="verify"
+    run_script -w "${WORK_DIR}" jeap-oauth-mock-server 1.2.3
+    [ "$status" -ne 0 ]
+    [[ "$output" != *"npm debug log"* ]]
+    [[ "$output" == *"./mvnw verify failed"* ]]
 }
 
 # --- Logging ------------------------------------------------------------------
