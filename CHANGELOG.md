@@ -3,9 +3,9 @@
 ## [41.46.0] - 2026-12-01
 
 ### Changed
-
 - Update parent from 12.0.0 to 12.0.1
 - Publish releases to Maven Central again
+- update jeap-spring-boot-tls-starter from 19.71.0 to 19.72.0
 
 ## [41.45.1] - 2026-12-01
 ### Changed
