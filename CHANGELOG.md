@@ -10,6 +10,7 @@
 - update jeap-opensearch-index-type-registry-maven-plugin from 3.51.0 to 3.52.0
 - update jeap-spring-boot-jwe-starter from 1.66.0 to 1.67.0
 - update jeap-truststore-maven-plugin from 3.71.0 to 3.72.0
+- update jeap-db-schema-publisher from 3.72.0 to 3.73.0
 
 ## [41.45.1] - 2026-12-01
 ### Changed
