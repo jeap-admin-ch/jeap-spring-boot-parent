@@ -15,6 +15,8 @@
 - update jeap-spring-boot-db-migration-starter from 19.71.0 to 19.72.0
 - update jeap-spring-boot-config-aws-starter from 19.73.1 to 19.74.0
 - update jeap-spring-boot-starters from 25.36.0 to 25.37.0
+- update jeap-open-api-publisher from 8.35.0 to 8.36.0
+- update jeap-spring-boot-security-client-starter from 25.35.0 to 25.37.0
 
 ## [41.45.1] - 2026-12-01
 ### Changed
