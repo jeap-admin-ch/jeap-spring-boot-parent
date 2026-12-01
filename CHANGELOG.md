@@ -1,5 +1,10 @@
 # Changelog
 
+## [41.45.1] - 2026-12-01
+### Changed
+- update jeap-server-sent-events from 13.37.0 to 13.37.1
+- No code changes, only a version bump to trigger a new release with the same content as 13.37.0.
+
 ## [41.45.0] - 2026-11-30
 
 ### Changed
