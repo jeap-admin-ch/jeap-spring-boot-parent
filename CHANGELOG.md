@@ -7,6 +7,7 @@
 - Publish releases to Maven Central again
 - update jeap-spring-boot-tls-starter from 19.71.0 to 19.72.0
 - update jeap-opensearch-index-type from 1.69.0 to 1.70.0
+- update jeap-opensearch-index-type-registry-maven-plugin from 3.51.0 to 3.52.0
 
 ## [41.45.1] - 2026-12-01
 ### Changed
