@@ -1,5 +1,11 @@
 # Changelog
 
+## [41.46.0] - 2026-12-01
+
+### Changed
+
+- Update parent from 12.0.0 to 12.0.1
+
 ## [41.45.1] - 2026-12-01
 ### Changed
 - update jeap-server-sent-events from 13.37.0 to 13.37.1
