@@ -5,6 +5,7 @@
 ### Changed
 
 - Update parent from 12.0.0 to 12.0.1
+- Publish releases to Maven Central again
 
 ## [41.45.1] - 2026-12-01
 ### Changed
