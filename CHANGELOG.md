@@ -33,6 +33,10 @@
 - update jeap-messaging-sequential-inbox from 22.33.0 to 22.34.0-SNAPSHOT
 - update jeap-spring-boot-security-starter from 25.35.0 to 25.37.0
 - update jeap-messaging-sequential-inbox from 22.34.0-SNAPSHOT to 22.34.0
+- update jeap-messaging from 19.38.0 to 19.39.0
+- The `jeap_messaging_total` metric has a new `encrypted` (`0`/`1`) tag, so it shows per message type whether
+  messages are sent and received encrypted
+- `KafkaMessagingMetrics.incrementSend` and `incrementConsume` take an additional `encrypted` parameter
 
 ## [41.45.1] - 2026-12-01
 ### Changed
