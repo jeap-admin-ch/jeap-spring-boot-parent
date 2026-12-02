@@ -37,6 +37,7 @@
 - The `jeap_messaging_total` metric has a new `encrypted` (`0`/`1`) tag, so it shows per message type whether
   messages are sent and received encrypted
 - `KafkaMessagingMetrics.incrementSend` and `incrementConsume` take an additional `encrypted` parameter
+- update jeap-messaging-outbox from 18.39.0 to 18.40.0
 
 ## [41.45.1] - 2026-12-01
 ### Changed
