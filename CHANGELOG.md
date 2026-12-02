@@ -1,48 +1,11 @@
 # Changelog
 
-## [41.46.0] - 2026-12-01
-
+## [41.46.0] - 2026-12-02
 ### Changed
 - Update parent from 12.0.0 to 12.0.1
-- Publish releases to Maven Central again
-- update jeap-spring-boot-tls-starter from 19.71.0 to 19.72.0
-- update jeap-opensearch-index-type from 1.69.0 to 1.70.0
-- update jeap-opensearch-index-type-registry-maven-plugin from 3.51.0 to 3.52.0
-- update jeap-spring-boot-jwe-starter from 1.66.0 to 1.67.0
-- update jeap-truststore-maven-plugin from 3.71.0 to 3.72.0
-- update jeap-db-schema-publisher from 3.72.0 to 3.73.0
-- update jeap-spring-boot-roles-anywhere-starter from 3.73.0 to 3.74.0
-- update jeap-spring-boot-db-migration-starter from 19.71.0 to 19.72.0
-- update jeap-spring-boot-config-aws-starter from 19.73.1 to 19.74.0
-- update jeap-spring-boot-starters from 25.36.0 to 25.37.0
-- update jeap-open-api-publisher from 8.35.0 to 8.36.0
-- update jeap-spring-boot-security-client-starter from 25.35.0 to 25.37.0
-- update jeap-spring-boot-mcp-starter from 1.8.0 to 1.9.0
-- update jeap-starter from 25.35.0 to 25.37.0
-- update jeap-opensearch-searchitem-api from 3.37.0 to 3.38.0
-- update jeap-opensearch-client-starter from 3.37.0 to 3.38.0
-- update jeap-crypto from 11.35.0 to 11.36.0
-- update jeap-spring-boot-vault-starter from 25.35.0 to 25.37.0
-- update jeap-messaging from 19.37.0 to 19.38.0
-- update jeap-messaging-outbox from 18.38.0 to 18.39.0
-- update jeap-server-sent-events from 13.37.1 to 13.38.0
-- update jeap-reaction-observer from 11.41.0 to 11.42.0
-- update jeap-spring-boot-starters from 25.35.0 to 25.37.0
-- update jeap-audit from 11.38.0 to 11.39.0
-- update jeap-spring-modulith-error-handling-starter from 1.43.0 to 1.44.0
-- update jeap-messaging-sequential-inbox from 22.33.0 to 22.34.0-SNAPSHOT
-- update jeap-spring-boot-security-starter from 25.35.0 to 25.37.0
-- update jeap-messaging-sequential-inbox from 22.34.0-SNAPSHOT to 22.34.0
-- update jeap-messaging from 19.38.0 to 19.39.0
+  - Publish releases to Maven Central again
 - The `jeap_messaging_total` metric has a new `encrypted` (`0`/`1`) tag, so it shows per message type whether
   messages are sent and received encrypted
-- `KafkaMessagingMetrics.incrementSend` and `incrementConsume` take an additional `encrypted` parameter
-- update jeap-messaging-outbox from 18.39.0 to 18.40.0
-- update jeap-spring-modulith-error-handling-starter from 1.44.0 to 1.45.0
-- update jeap-audit from 11.39.0 to 11.40.0
-- update jeap-messaging-sequential-inbox from 22.34.0 to 22.35.0
-- update jeap-server-sent-events from 13.38.0 to 13.39.0
-- update jeap-reaction-observer from 11.42.0 to 11.43.0
 
 ## [41.45.1] - 2026-12-01
 ### Changed
