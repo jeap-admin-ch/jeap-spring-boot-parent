@@ -40,6 +40,7 @@
 - update jeap-messaging-outbox from 18.39.0 to 18.40.0
 - update jeap-spring-modulith-error-handling-starter from 1.44.0 to 1.45.0
 - update jeap-audit from 11.39.0 to 11.40.0
+- update jeap-messaging-sequential-inbox from 22.34.0 to 22.35.0
 
 ## [41.45.1] - 2026-12-01
 ### Changed
