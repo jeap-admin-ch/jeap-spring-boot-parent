@@ -38,6 +38,7 @@
   messages are sent and received encrypted
 - `KafkaMessagingMetrics.incrementSend` and `incrementConsume` take an additional `encrypted` parameter
 - update jeap-messaging-outbox from 18.39.0 to 18.40.0
+- update jeap-spring-modulith-error-handling-starter from 1.44.0 to 1.45.0
 
 ## [41.45.1] - 2026-12-01
 ### Changed
