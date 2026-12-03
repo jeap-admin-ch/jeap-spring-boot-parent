@@ -1,40 +1,15 @@
 # Changelog
 
-## [41.47.0] - 2026-12-03
+## [42.0.0] - 2026-12-03
 
 ### Changed
 - Update parent from 12.0.1 to 13.0.0
-- update jeap-spring-boot-tls-starter from 19.72.0 to 19.73.0
-- update jeap-spring-boot-roles-anywhere-starter from 3.74.0 to 3.75.0
-- update jeap-truststore-maven-plugin from 3.72.0 to 3.73.0
-- update jeap-opensearch-index-type from 1.70.0 to 1.71.0
-- update jeap-spring-boot-db-migration-starter from 19.72.0 to 19.73.0
-- update jeap-spring-boot-config-aws-starter from 19.74.0 to 19.75.0
-- update jeap-db-schema-publisher from 3.73.0 to 3.74.0
-- update jeap-spring-boot-jwe-starter from 1.67.0 to 1.68.0
-- update jeap-opensearch-index-type-registry-maven-plugin from 3.52.0 to 3.53.0
-- update jeap-spring-boot-starters from 25.37.0 to 25.38.0
-- Security starter IT support (`jeap-spring-boot-security-starter-it`): depend on `io.rest-assured:json-path-gpath`
-  explicitly, as REST Assured 7 no longer brings a JSON path engine along with `rest-assured`.
-- update jeap-open-api-publisher from 8.36.0 to 8.37.0
-- update jeap-spring-boot-security-client-starter from 25.37.0 to 25.38.0
-- update jeap-opensearch-searchitem-api from 3.38.0 to 3.39.0
-- update jeap-starter from 25.37.0 to 25.38.0
-- update jeap-opensearch-client-starter from 3.38.0 to 3.39.0
-- update jeap-crypto from 11.36.0 to 11.37.0
-- update jeap-spring-boot-vault-starter from 25.37.0 to 25.38.0
-- update jeap-spring-boot-mcp-starter from 1.9.0 to 1.10.0
-- update jeap-messaging from 19.39.0 to 19.40.0
-- jeap-messaging-avro-maven-plugin: when deploying message type artifacts, treat Nexus rejecting the upload with a bare
-  "HTTP Status: 400" as an already deployed artifact instead of failing the build, so the remaining types still get
-  published
-- update jeap-messaging-outbox from 18.40.0 to 18.41.0
-- update jeap-server-sent-events from 13.39.0 to 13.40.0
-- update jeap-messaging-sequential-inbox from 22.35.0 to 22.36.0
-- update jeap-spring-boot-security-starter from 25.37.0 to 25.38.0
-- update jeap-reaction-observer from 11.43.0 to 11.44.0
-- update jeap-spring-modulith-error-handling-starter from 1.45.0 to 1.46.0
-- update jeap-audit from 11.40.0 to 11.41.0
+  - io.rest-assured 6.3.0 → 7.0.0 (major)
+- REST Assured 7 renamed `json-path` and `xml-path` to `json-path-gpath` and `xml-path-gpath` and no longer
+  brings them along with `rest-assured`. The new modules are now managed as well. **Breaking:** projects whose
+  tests evaluate JSON or XML paths (e.g. `body("field", ...)`) fail with "no JSON path engine is on the
+  classpath" until they add `io.rest-assured:json-path-gpath` (or `xml-path-gpath`) as a test dependency.
+  `json-path` and `xml-path` stay managed for now; they relocate to the new names and are removed in REST Assured 8.
 
 ## [41.46.0] - 2026-12-02
 ### Changed
