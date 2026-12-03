@@ -24,6 +24,10 @@
 - update jeap-crypto from 11.36.0 to 11.37.0
 - update jeap-spring-boot-vault-starter from 25.37.0 to 25.38.0
 - update jeap-spring-boot-mcp-starter from 1.9.0 to 1.10.0
+- update jeap-messaging from 19.39.0 to 19.40.0
+- jeap-messaging-avro-maven-plugin: when deploying message type artifacts, treat Nexus rejecting the upload with a bare
+  "HTTP Status: 400" as an already deployed artifact instead of failing the build, so the remaining types still get
+  published
 
 ## [41.46.0] - 2026-12-02
 ### Changed
