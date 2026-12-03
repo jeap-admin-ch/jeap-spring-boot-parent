@@ -28,6 +28,7 @@
 - jeap-messaging-avro-maven-plugin: when deploying message type artifacts, treat Nexus rejecting the upload with a bare
   "HTTP Status: 400" as an already deployed artifact instead of failing the build, so the remaining types still get
   published
+- update jeap-messaging-outbox from 18.40.0 to 18.41.0
 
 ## [41.46.0] - 2026-12-02
 ### Changed
