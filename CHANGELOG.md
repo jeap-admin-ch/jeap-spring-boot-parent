@@ -6,6 +6,7 @@
 - Update parent from 12.0.1 to 13.0.0
 - update jeap-spring-boot-tls-starter from 19.72.0 to 19.73.0
 - update jeap-spring-boot-roles-anywhere-starter from 3.74.0 to 3.75.0
+- update jeap-truststore-maven-plugin from 3.72.0 to 3.73.0
 
 ## [41.46.0] - 2026-12-02
 ### Changed
