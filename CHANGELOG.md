@@ -13,6 +13,9 @@
 - update jeap-db-schema-publisher from 3.73.0 to 3.74.0
 - update jeap-spring-boot-jwe-starter from 1.67.0 to 1.68.0
 - update jeap-opensearch-index-type-registry-maven-plugin from 3.52.0 to 3.53.0
+- update jeap-spring-boot-starters from 25.37.0 to 25.38.0
+- Security starter IT support (`jeap-spring-boot-security-starter-it`): depend on `io.rest-assured:json-path-gpath`
+  explicitly, as REST Assured 7 no longer brings a JSON path engine along with `rest-assured`.
 
 ## [41.46.0] - 2026-12-02
 ### Changed
