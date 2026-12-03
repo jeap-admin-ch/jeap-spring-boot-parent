@@ -9,6 +9,7 @@
 - update jeap-truststore-maven-plugin from 3.72.0 to 3.73.0
 - update jeap-opensearch-index-type from 1.70.0 to 1.71.0
 - update jeap-spring-boot-db-migration-starter from 19.72.0 to 19.73.0
+- update jeap-spring-boot-config-aws-starter from 19.74.0 to 19.75.0
 
 ## [41.46.0] - 2026-12-02
 ### Changed
