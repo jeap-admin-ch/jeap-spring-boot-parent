@@ -20,6 +20,7 @@
 - update jeap-spring-boot-security-client-starter from 25.37.0 to 25.38.0
 - update jeap-opensearch-searchitem-api from 3.38.0 to 3.39.0
 - update jeap-starter from 25.37.0 to 25.38.0
+- update jeap-opensearch-client-starter from 3.38.0 to 3.39.0
 
 ## [41.46.0] - 2026-12-02
 ### Changed
