@@ -29,6 +29,7 @@
 - update jeap-spring-boot-security-starter from 25.38.0 to 25.39.0
 - update jeap-spring-modulith-error-handling-starter from 1.46.0 to 1.47.0
 - update jeap-spring-boot-mcp-starter from 1.10.0 to 1.11.0
+- update jeap-audit from 11.41.0 to 11.42.0
 
 ## [42.0.0] - 2026-12-03
 
