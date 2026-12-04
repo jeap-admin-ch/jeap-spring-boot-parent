@@ -5,6 +5,7 @@
 ### Changed
 - Update parent from 13.0.0 to 13.1.0
 - update jeap-spring-boot-tls-starter from 19.73.0 to 19.74.0
+- update jeap-spring-boot-roles-anywhere-starter from 3.75.0 to 3.76.0
 
 ## [42.0.0] - 2026-12-03
 
