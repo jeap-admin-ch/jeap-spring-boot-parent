@@ -10,6 +10,7 @@
 - update jeap-opensearch-index-type from 1.71.0 to 1.72.0
 - update jeap-spring-boot-config-aws-starter from 19.75.0 to 19.76.0
 - update jeap-db-schema-publisher from 3.74.0 to 3.75.0
+- update jeap-spring-boot-jwe-starter from 1.68.0 to 1.69.0
 
 ## [42.0.0] - 2026-12-03
 
