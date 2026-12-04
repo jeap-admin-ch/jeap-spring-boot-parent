@@ -19,6 +19,7 @@
 - update jeap-spring-boot-vault-starter from 25.38.0 to 25.39.0
 - update jeap-opensearch-searchitem-api from 3.39.0 to 3.40.0
 - update jeap-starter from 25.38.0 to 25.39.0
+- update jeap-truststore-maven-plugin from 3.73.0 to 3.74.0
 
 ## [42.0.0] - 2026-12-03
 
