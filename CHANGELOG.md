@@ -15,6 +15,8 @@
 - update jeap-opensearch-index-type-registry-maven-plugin from 3.53.0 to 3.54.0
 - update jeap-open-api-publisher from 8.37.0 to 8.38.0
 - update jeap-spring-boot-security-client-starter from 25.38.0 to 25.39.0
+- update jeap-crypto from 11.37.0 to 11.38.0
+- update jeap-spring-boot-vault-starter from 25.38.0 to 25.39.0
 
 ## [42.0.0] - 2026-12-03
 
