@@ -27,7 +27,7 @@
     </licenses>
 
     <artifactId>jeap-spring-boot-parent</artifactId>
-    <version>42.1.0-SNAPSHOT</version>
+    <version>42.2.0-SNAPSHOT</version>
     <name>jeap-spring-boot-parent</name>
     <description>A common parent project</description>
     <packaging>pom</packaging>
@@ -41,7 +41,7 @@
     <properties>
         <!-- jEAP Libraries -->
         <jeap-starter.version>25.39.0</jeap-starter.version>
-        <jeap-db-migration-starter.version>19.74.0</jeap-db-migration-starter.version>
+        <jeap-db-rhos-starter.version>19.75.0</jeap-db-rhos-starter.version>
         <jeap-config-aws-starter.version>19.76.0</jeap-config-aws-starter.version>
         <jeap-tls-starter.version>19.74.0</jeap-tls-starter.version>
         <jeap-messaging.version>19.41.0</jeap-messaging.version>
@@ -136,7 +136,12 @@
             <dependency>
                 <groupId>ch.admin.bit.jeap</groupId>
                 <artifactId>jeap-spring-boot-db-migration-starter</artifactId>
-                <version>${jeap-db-migration-starter.version}</version>
+                <version>${jeap-db-rhos-starter.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>ch.admin.bit.jeap</groupId>
+                <artifactId>jeap-spring-boot-db-rhos-starter</artifactId>
+                <version>${jeap-db-rhos-starter.version}</version>
             </dependency>
             <dependency>
                 <groupId>ch.admin.bit.jeap</groupId>

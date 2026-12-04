@@ -33,7 +33,8 @@ Managed starters using this property include:
 - `jeap-spring-boot-featureflag-starter`
 
 A few starters are versioned independently of `jeap-starter.version`, e.g.
-`jeap-spring-boot-db-migration-starter` (`jeap-db-migration-starter.version`),
+`jeap-spring-boot-db-migration-starter` and `jeap-spring-boot-db-rhos-starter` (both released together
+from one repository, `jeap-db-rhos-starter.version`),
 `jeap-spring-boot-config-aws-starter` (`jeap-config-aws-starter.version`),
 `jeap-spring-boot-tls-starter` (`jeap-tls-starter.version`) and
 `jeap-spring-boot-roles-anywhere-starter` (`jeap-spring-boot-roles-anywhere-starter.version`). The
