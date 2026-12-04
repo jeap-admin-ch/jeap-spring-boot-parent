@@ -1,5 +1,11 @@
 # Changelog
 
+## [42.1.0] - 2026-12-04
+
+### Changed
+
+- Update parent from 13.0.0 to 13.1.0
+
 ## [42.0.0] - 2026-12-03
 
 ### Changed
