@@ -7,6 +7,7 @@
 - update jeap-spring-boot-tls-starter from 19.73.0 to 19.74.0
 - update jeap-spring-boot-roles-anywhere-starter from 3.75.0 to 3.76.0
 - update jeap-spring-boot-db-migration-starter from 19.73.0 to 19.74.0
+- update jeap-opensearch-index-type from 1.71.0 to 1.72.0
 
 ## [42.0.0] - 2026-12-03
 
