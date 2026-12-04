@@ -22,6 +22,7 @@
 - update jeap-truststore-maven-plugin from 3.73.0 to 3.74.0
 - update jeap-opensearch-client-starter from 3.39.0 to 3.40.0
 - update jeap-messaging from 19.40.0 to 19.41.0
+- update jeap-messaging-outbox from 18.41.0 to 18.42.0
 
 ## [42.0.0] - 2026-12-03
 
