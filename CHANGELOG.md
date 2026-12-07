@@ -18,6 +18,8 @@
 - update jeap-spring-boot-starters from 25.39.0 to 25.41.0
 - update jeap-open-api-publisher from 8.38.0 to 8.40.0
 - update jeap-spring-boot-security-client-starter from 25.40.0 to 25.41.0
+- update jeap-spring-boot-mcp-starter from 1.11.0 to 1.13.0
+- update jeap-starter from 25.40.0 to 25.41.0
 
 ## [42.2.0] - 2026-12-04
 
