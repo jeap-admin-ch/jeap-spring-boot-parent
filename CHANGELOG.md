@@ -7,6 +7,7 @@
 - update jeap-truststore-maven-plugin from 3.74.0 to 3.76.0
 - Update parent from 13.2.0 to 13.3.0
 - update jeap-spring-boot-tls-starter from 19.74.0 to 19.76.0
+- update jeap-opensearch-index-type from 1.72.0 to 1.74.0
 
 ## [42.2.0] - 2026-12-04
 
