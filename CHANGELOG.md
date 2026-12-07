@@ -31,6 +31,8 @@
 - update jeap-server-sent-events from 13.41.0 to 13.43.0
 - update jeap-messaging from 19.42.0 to 19.43.0
 - update jeap-messaging-outbox from 18.42.0 to 18.44.0
+- update jeap-reaction-observer from 11.45.0 to 11.47.0
+- update jeap-spring-boot-starters from 25.40.0 to 25.41.0
 
 ## [42.2.0] - 2026-12-04
 
