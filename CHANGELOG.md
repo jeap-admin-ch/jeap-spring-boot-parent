@@ -15,6 +15,7 @@
 - update jeap-opensearch-index-type-registry-maven-plugin from 3.54.0 to 3.56.0
 - update jeap-opensearch-index-type from 1.73.0 to 1.74.0
 - update jeap-spring-boot-roles-anywhere-starter from 3.76.0 to 3.78.0
+- update jeap-spring-boot-starters from 25.39.0 to 25.41.0
 
 ## [42.2.0] - 2026-12-04
 
