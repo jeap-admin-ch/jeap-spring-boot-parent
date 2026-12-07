@@ -20,6 +20,7 @@
 - update jeap-spring-boot-security-client-starter from 25.40.0 to 25.41.0
 - update jeap-spring-boot-mcp-starter from 1.11.0 to 1.13.0
 - update jeap-starter from 25.40.0 to 25.41.0
+- update jeap-opensearch-searchitem-api from 3.40.0 to 3.42.0
 
 ## [42.2.0] - 2026-12-04
 
