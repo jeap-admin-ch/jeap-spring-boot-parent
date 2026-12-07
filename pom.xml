@@ -27,7 +27,7 @@
     </licenses>
 
     <artifactId>jeap-spring-boot-parent</artifactId>
-    <version>42.3.0-SNAPSHOT</version>
+    <version>42.3.1-SNAPSHOT</version>
     <name>jeap-spring-boot-parent</name>
     <description>A common parent project</description>
     <packaging>pom</packaging>
@@ -44,7 +44,7 @@
         <jeap-db-rhos-starter.version>19.77.0</jeap-db-rhos-starter.version>
         <jeap-config-aws-starter.version>19.78.0</jeap-config-aws-starter.version>
         <jeap-tls-starter.version>19.76.0</jeap-tls-starter.version>
-        <jeap-messaging.version>19.43.0</jeap-messaging.version>
+        <jeap-messaging.version>19.43.1</jeap-messaging.version>
         <jeap-messaging-outbox.version>18.44.0</jeap-messaging-outbox.version>
         <jeap-messaging-sequential-inbox.version>22.39.0</jeap-messaging-sequential-inbox.version>
         <jeap-reaction-observer.version>11.47.0</jeap-reaction-observer.version>

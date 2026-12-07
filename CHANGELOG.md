@@ -1,5 +1,11 @@
 # Changelog
 
+## [42.3.1] - 2026-12-07
+### Changed
+- update jeap-messaging from 19.43.0 to 19.43.1
+- jeap-messaging-avro-maven-plugin: when deploying message type artifacts, also treat Nexus rejecting the upload with a
+  bare "HTTP Status: 409" as an already deployed artifact instead of failing the build
+
 ## [42.3.0] - 2026-12-07
 
 ### Changed
