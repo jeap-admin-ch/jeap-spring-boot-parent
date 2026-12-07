@@ -28,6 +28,8 @@
 - update jeap-spring-boot-roles-anywhere-starter from 3.77.0 to 3.78.0
 - 
 - update jeap-crypto from 11.39.0 to 11.40.0
+- update jeap-server-sent-events from 13.41.0 to 13.43.0
+- update jeap-messaging from 19.42.0 to 19.43.0
 
 ## [42.2.0] - 2026-12-04
 
