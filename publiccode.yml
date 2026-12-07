@@ -1,8 +1,8 @@
 publiccodeYmlVersion: 0.5.0
 name: jeap-spring-boot-parent
 applicationSuite: jEAP
-softwareVersion: 42.2.0
-releaseDate: 2026-12-04
+softwareVersion: 42.3.0
+releaseDate: 2026-12-07
 url: "https://github.com/jeap-admin-ch/jeap-spring-boot-parent.git"
 landingURL: "https://github.com/jeap-admin-ch/jeap"
 platforms:
