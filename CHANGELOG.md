@@ -8,6 +8,7 @@
 - update jeap-messaging-outbox from 18.44.0 to 18.44.1
 - update jeap-server-sent-events from 13.43.0 to 13.43.1
 - update jeap-messaging-sequential-inbox from 22.39.0 to 22.39.1
+- update jeap-reaction-observer from 11.47.0 to 11.47.1
 
 ## [42.3.0] - 2026-12-07
 
