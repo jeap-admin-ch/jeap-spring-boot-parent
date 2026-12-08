@@ -1,5 +1,11 @@
 # Changelog
 
+## [42.4.0] - 2026-12-08
+
+### Changed
+
+- Update parent from 13.3.0 to 13.4.0
+
 ## [42.3.1] - 2026-12-07
 ### Changed
 - update jeap-messaging from 19.43.0 to 19.43.1
