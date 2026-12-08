@@ -6,6 +6,7 @@
 - Update parent from 13.3.0 to 13.4.0
 - update jeap-opensearch-index-type from 1.74.0 to 1.75.0
 - update jeap-db-schema-publisher from 3.77.0 to 3.78.0
+- update jeap-spring-boot-db-rhos-starter from 19.77.0 to 19.78.0
 
 ## [42.3.1] - 2026-12-07
 ### Changed
