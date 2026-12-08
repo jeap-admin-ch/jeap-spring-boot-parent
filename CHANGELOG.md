@@ -6,6 +6,7 @@
 - jeap-messaging-avro-maven-plugin: when deploying message type artifacts, also treat Nexus rejecting the upload with a
   bare "HTTP Status: 409" as an already deployed artifact instead of failing the build
 - update jeap-messaging-outbox from 18.44.0 to 18.44.1
+- update jeap-server-sent-events from 13.43.0 to 13.43.1
 
 ## [42.3.0] - 2026-12-07
 
