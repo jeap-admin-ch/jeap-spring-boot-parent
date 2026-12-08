@@ -9,6 +9,7 @@
 - update jeap-spring-boot-db-rhos-starter from 19.77.0 to 19.78.0
 - update jeap-spring-boot-jwe-starter from 1.71.0 to 1.72.0
 - update jeap-spring-boot-starters from 25.41.0 to 25.42.0
+- update jeap-opensearch-index-type-registry-maven-plugin from 3.56.0 to 3.57.0
 
 ## [42.3.1] - 2026-12-07
 ### Changed
