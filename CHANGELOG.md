@@ -24,6 +24,7 @@
 - update jeap-spring-boot-config-aws-starter from 19.78.0 to 19.79.0
 - update jeap-messaging from 19.43.1 to 19.44.0
 - update jeap-server-sent-events from 13.43.1 to 13.44.0
+- update jeap-messaging-outbox from 18.44.1 to 18.45.0
 
 ## [42.3.1] - 2026-12-07
 ### Changed
