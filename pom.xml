@@ -49,7 +49,7 @@
         <jeap-messaging-sequential-inbox.version>22.40.0</jeap-messaging-sequential-inbox.version>
         <jeap-reaction-observer.version>11.48.0</jeap-reaction-observer.version>
         <jeap-crypto.version>11.41.0</jeap-crypto.version>
-        <jeap-server-sent-events.version>13.44.0</jeap-server-sent-events.version>
+        <jeap-server-sent-events.version>13.45.0</jeap-server-sent-events.version>
         <jeap-db-schema-publisher.version>3.78.0</jeap-db-schema-publisher.version>
         <jeap-open-api-publisher.version>8.41.0</jeap-open-api-publisher.version>
         <jeap-spring-boot-roles-anywhere-starter.version>3.79.0</jeap-spring-boot-roles-anywhere-starter.version>
