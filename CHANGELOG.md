@@ -23,6 +23,7 @@
 - update jeap-crypto from 11.41.0 to 11.42.0
 - update jeap-spring-boot-vault-starter from 25.42.0 to 25.43.0
 - update jeap-messaging from 19.45.0 to 19.46.0
+- update jeap-messaging-outbox from 18.46.0 to 18.47.0
 
 ## [42.5.0] - 2026-12-09
 ### Changed
