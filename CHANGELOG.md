@@ -28,6 +28,7 @@
 - update jeap-messaging-sequential-inbox from 22.41.0 to 22.42.0
 - update jeap-spring-boot-security-starter from 25.42.0 to 25.43.0
 - update jeap-reaction-observer from 11.49.0 to 11.50.0
+- update jeap-spring-modulith-error-handling-starter from 1.51.0 to 1.52.0
 
 ## [42.5.0] - 2026-12-09
 ### Changed
