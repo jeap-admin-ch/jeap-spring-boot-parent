@@ -9,6 +9,7 @@
   the intermediate and the root certificate
 - update jeap-server-sent-events from 13.44.0 to 13.45.0
 - update jeap-messaging-outbox from 18.45.0 to 18.46.0
+- update jeap-messaging-sequential-inbox from 22.40.0 to 22.41.0
 
 ## [42.4.0] - 2026-12-08
 
