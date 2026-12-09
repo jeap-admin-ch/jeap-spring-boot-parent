@@ -22,6 +22,7 @@
 - update jeap-spring-boot-roles-anywhere-starter from 3.78.0 to 3.79.0
 - update jeap-spring-boot-tls-starter from 19.76.0 to 19.77.0
 - update jeap-spring-boot-config-aws-starter from 19.78.0 to 19.79.0
+- update jeap-messaging from 19.43.1 to 19.44.0
 
 ## [42.3.1] - 2026-12-07
 ### Changed
