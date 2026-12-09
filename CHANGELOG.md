@@ -20,6 +20,7 @@
 - update jeap-spring-boot-vault-starter from 25.41.0 to 25.42.0
 - update jeap-truststore-maven-plugin from 3.76.0 to 3.77.0
 - update jeap-spring-boot-roles-anywhere-starter from 3.78.0 to 3.79.0
+- update jeap-spring-boot-tls-starter from 19.76.0 to 19.77.0
 
 ## [42.3.1] - 2026-12-07
 ### Changed
