@@ -48,7 +48,7 @@
         <jeap-messaging-outbox.version>18.44.1</jeap-messaging-outbox.version>
         <jeap-messaging-sequential-inbox.version>22.39.1</jeap-messaging-sequential-inbox.version>
         <jeap-reaction-observer.version>11.47.1</jeap-reaction-observer.version>
-        <jeap-crypto.version>11.40.0</jeap-crypto.version>
+        <jeap-crypto.version>11.41.0</jeap-crypto.version>
         <jeap-server-sent-events.version>13.43.1</jeap-server-sent-events.version>
         <jeap-db-schema-publisher.version>3.78.0</jeap-db-schema-publisher.version>
         <jeap-open-api-publisher.version>8.41.0</jeap-open-api-publisher.version>
