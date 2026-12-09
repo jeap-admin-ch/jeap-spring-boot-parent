@@ -27,6 +27,7 @@
 - update jeap-server-sent-events from 13.45.0 to 13.46.0
 - update jeap-messaging-sequential-inbox from 22.41.0 to 22.42.0
 - update jeap-spring-boot-security-starter from 25.42.0 to 25.43.0
+- update jeap-reaction-observer from 11.49.0 to 11.50.0
 
 ## [42.5.0] - 2026-12-09
 ### Changed
