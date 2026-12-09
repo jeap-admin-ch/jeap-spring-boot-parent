@@ -8,6 +8,7 @@
 - Message signing: an entry of a subscriber certificate chain can contain several certificates, e.g. a PEM bundle of
   the intermediate and the root certificate
 - update jeap-server-sent-events from 13.44.0 to 13.45.0
+- update jeap-messaging-outbox from 18.45.0 to 18.46.0
 
 ## [42.4.0] - 2026-12-08
 
