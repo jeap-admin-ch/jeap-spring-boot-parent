@@ -15,6 +15,8 @@
 - update jeap-crypto from 11.42.0 to 11.42.1
 - update jeap-spring-boot-vault-starter from 25.43.0 to 25.43.1
 - update jeap-spring-boot-vault-starter from 25.43.1 to 25.43.2
+- update jeap-spring-boot-mcp-starter from 1.15.0 to 1.15.1
+- update jeap-starter from 25.43.0 to 25.43.2
 
 ## [42.6.0] - 2026-12-09
 
