@@ -17,6 +17,7 @@
 - update jeap-spring-boot-vault-starter from 25.43.1 to 25.43.2
 - update jeap-spring-boot-mcp-starter from 1.15.0 to 1.15.1
 - update jeap-starter from 25.43.0 to 25.43.2
+- update jeap-opensearch-searchitem-api from 3.44.0 to 3.44.1
 
 ## [42.6.0] - 2026-12-09
 
