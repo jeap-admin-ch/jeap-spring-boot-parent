@@ -24,6 +24,7 @@
 - update jeap-messaging from 19.46.1 to 19.46.2
 - update jeap-truststore-maven-plugin from 3.78.0 to 3.79.0
 - update jeap-spring-boot-roles-anywhere-starter from 3.80.0 to 3.81.0
+- update jeap-spring-boot-tls-starter from 19.78.0 to 19.79.0
 
 ## [42.6.0] - 2026-12-09
 
