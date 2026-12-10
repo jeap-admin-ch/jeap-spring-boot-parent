@@ -12,6 +12,9 @@
 - postgresql-aws-starter: fix Sonar code smell (empty methods) in the NullParameterRoundtripProbe test helper
 - update jeap-open-api-publisher from 8.42.0 to 8.42.1
 - update jeap-spring-boot-security-client-starter from 25.43.0 to 25.43.2
+- update jeap-crypto from 11.42.0 to 11.42.1
+- update jeap-spring-boot-vault-starter from 25.43.0 to 25.43.1
+- update jeap-spring-boot-vault-starter from 25.43.1 to 25.43.2
 
 ## [42.6.0] - 2026-12-09
 
