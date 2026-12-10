@@ -40,6 +40,9 @@
 - update jeap-spring-boot-mcp-starter from 1.15.1 to 1.16.0
 - update jeap-opensearch-index-type-registry-maven-plugin from 3.58.0 to 3.59.0
 - update jeap-messaging from 19.46.2 to 19.47.0
+- update jeap-server-sent-events from 13.46.0 to 13.46.1
+- update jeap-starter from 25.43.0 to 25.43.1
+- update jeap-starter from 25.43.1 to 25.43.2
 
 ## [42.6.0] - 2026-12-09
 
