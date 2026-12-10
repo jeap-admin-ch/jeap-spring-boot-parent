@@ -10,6 +10,8 @@
 - Refactor `CertificateHelperTest` so that the lambdas passed to `assertThrows` contain a single invocation
 - update jeap-spring-boot-starters from 25.43.1 to 25.43.2
 - postgresql-aws-starter: fix Sonar code smell (empty methods) in the NullParameterRoundtripProbe test helper
+- update jeap-open-api-publisher from 8.42.0 to 8.42.1
+- update jeap-spring-boot-security-client-starter from 25.43.0 to 25.43.2
 
 ## [42.6.0] - 2026-12-09
 
