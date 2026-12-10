@@ -51,6 +51,7 @@
 - update jeap-messaging-outbox from 18.47.0 to 18.47.1
 - update jeap-spring-modulith-error-handling-starter from 1.52.0 to 1.53.0
 - update jeap-messaging from 19.46.0 to 19.46.2
+- update jeap-audit from 11.47.0 to 11.47.1
 
 ## [42.6.0] - 2026-12-09
 
