@@ -1,7 +1,9 @@
 # Changelog
 
 ## [42.6.1] - 2026-12-10
+
 ### Changed
+- Update parent from 13.5.0 to 14.0.0
 - update jeap-spring-boot-starters from 25.43.0 to 25.43.1
 - postgresql-aws-starter: avoid an additional DB roundtrip per NULL parameter without SQL type (JEAP-7981) by
   setting `spring.jdbc.getParameterType.ignore=true` (Spring does not detect the PostgreSQL driver behind the
