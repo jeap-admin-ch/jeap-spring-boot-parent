@@ -22,6 +22,7 @@
 - update jeap-opensearch-searchitem-api from 3.44.0 to 3.44.1
 - update jeap-opensearch-client-starter from 3.44.0 to 3.44.1
 - update jeap-messaging from 19.46.1 to 19.46.2
+- update jeap-truststore-maven-plugin from 3.78.0 to 3.79.0
 
 ## [42.6.0] - 2026-12-09
 
