@@ -38,6 +38,7 @@
 - update jeap-spring-boot-vault-starter from 25.43.2 to 25.44.0
 - update jeap-opensearch-client-starter from 3.44.1 to 3.45.0
 - update jeap-spring-boot-mcp-starter from 1.15.1 to 1.16.0
+- update jeap-opensearch-index-type-registry-maven-plugin from 3.58.0 to 3.59.0
 
 ## [42.6.0] - 2026-12-09
 
