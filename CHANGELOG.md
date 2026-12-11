@@ -1,5 +1,10 @@
 # Changelog
 
+## [42.8.0] - 2026-12-11
+### Changed
+- update jeap-spring-boot-starters from 25.45.0 to 25.46.0
+- security-starter: suppress Bearer authentication error descriptions by default (`suppress-error-description: false` opts out); retain suppressed diagnostics at DEBUG when INFO failure logging is disabled (ALVA-486).
+
 ## [42.7.0] - 2026-12-11
 
 ### Changed
