@@ -18,6 +18,7 @@
 - update jeap-spring-boot-security-starter from 25.45.0 to 25.46.0
 - update jeap-reaction-observer from 11.51.0 to 11.52.0
 - update jeap-spring-modulith-error-handling-starter from 1.54.0 to 1.55.0
+- update jeap-audit from 11.48.0 to 11.49.0
 
 ## [42.7.0] - 2026-12-11
 
