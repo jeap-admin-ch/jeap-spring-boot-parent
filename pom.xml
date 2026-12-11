@@ -46,7 +46,7 @@
         <jeap-tls-starter.version>19.80.0</jeap-tls-starter.version>
         <jeap-messaging.version>19.48.0</jeap-messaging.version>
         <jeap-messaging-outbox.version>18.48.0</jeap-messaging-outbox.version>
-        <jeap-messaging-sequential-inbox.version>22.42.1</jeap-messaging-sequential-inbox.version>
+        <jeap-messaging-sequential-inbox.version>22.43.0</jeap-messaging-sequential-inbox.version>
         <jeap-reaction-observer.version>11.50.1</jeap-reaction-observer.version>
         <jeap-crypto.version>11.44.0</jeap-crypto.version>
         <jeap-server-sent-events.version>13.47.0</jeap-server-sent-events.version>

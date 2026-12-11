@@ -25,6 +25,8 @@
 - update jeap-messaging from 19.47.0 to 19.48.0
 - update jeap-server-sent-events from 13.46.1 to 13.47.0
 - update jeap-messaging-outbox from 18.47.1 to 18.48.0
+- update jeap-messaging-sequential-inbox from 22.42.1 to 22.43.0
+- update jeap-spring-boot-security-starter from 25.44.0 to 25.45.0
 
 ## [42.6.1] - 2026-12-10
 
