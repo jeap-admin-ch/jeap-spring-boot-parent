@@ -14,6 +14,8 @@
 - update jeap-spring-boot-jwe-starter from 1.74.0 to 1.75.0
 - update jeap-opensearch-index-type-registry-maven-plugin from 3.59.0 to 3.60.0
 - update jeap-spring-boot-starters from 25.44.0 to 25.45.0
+- update jeap-open-api-publisher from 8.43.0 to 8.44.0
+- update jeap-spring-boot-security-client-starter from 25.44.0 to 25.45.0
 
 ## [42.6.1] - 2026-12-10
 
