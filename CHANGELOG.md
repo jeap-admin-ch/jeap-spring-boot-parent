@@ -1,5 +1,11 @@
 # Changelog
 
+## [42.7.0] - 2026-12-11
+
+### Changed
+
+- Update parent from 14.0.0 to 14.1.0
+
 ## [42.6.1] - 2026-12-10
 
 ### Changed
