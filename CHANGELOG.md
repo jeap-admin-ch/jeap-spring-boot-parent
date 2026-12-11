@@ -4,6 +4,8 @@
 ### Changed
 - update jeap-spring-boot-starters from 25.45.0 to 25.46.0
 - security-starter: suppress Bearer authentication error descriptions by default (`suppress-error-description: false` opts out); retain suppressed diagnostics at DEBUG when INFO failure logging is disabled (ALVA-486).
+- update jeap-open-api-publisher from 8.44.0 to 8.45.0
+- update jeap-spring-boot-security-client-starter from 25.45.0 to 25.46.0
 
 ## [42.7.0] - 2026-12-11
 
