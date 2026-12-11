@@ -5,6 +5,7 @@
 ### Changed
 - Update parent from 14.0.0 to 14.1.0
 - update jeap-truststore-maven-plugin from 3.79.0 to 3.80.0
+- update jeap-spring-boot-tls-starter from 19.79.0 to 19.80.0
 
 ## [42.6.1] - 2026-12-10
 
