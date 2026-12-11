@@ -12,6 +12,7 @@
 - update jeap-db-schema-publisher from 3.80.0 to 3.81.0
 - update jeap-spring-boot-db-rhos-starter from 19.80.0 to 19.81.0
 - update jeap-spring-boot-jwe-starter from 1.74.0 to 1.75.0
+- update jeap-opensearch-index-type-registry-maven-plugin from 3.59.0 to 3.60.0
 
 ## [42.6.1] - 2026-12-10
 
