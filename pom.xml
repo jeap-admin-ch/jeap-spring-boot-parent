@@ -41,7 +41,7 @@
     <properties>
         <!-- jEAP Libraries -->
         <jeap-starter.version>25.44.0</jeap-starter.version>
-        <jeap-db-rhos-starter.version>19.80.0</jeap-db-rhos-starter.version>
+        <jeap-db-rhos-starter.version>19.81.0</jeap-db-rhos-starter.version>
         <jeap-config-aws-starter.version>19.82.0</jeap-config-aws-starter.version>
         <jeap-tls-starter.version>19.80.0</jeap-tls-starter.version>
         <jeap-messaging.version>19.47.0</jeap-messaging.version>
