@@ -22,6 +22,7 @@
 - update jeap-spring-modulith-error-handling-starter from 1.54.0 to 1.55.0
 - update jeap-audit from 11.48.0 to 11.49.0
 - update jeap-opensearch-index-type from 1.78.0 to 1.79.0
+- update jeap-db-schema-publisher from 3.81.0 to 3.82.0
 
 ## [42.7.0] - 2026-12-11
 
