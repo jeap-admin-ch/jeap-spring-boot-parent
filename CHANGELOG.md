@@ -37,6 +37,7 @@
 - update jeap-crypto from 11.45.0 to 11.46.0
 - update jeap-spring-boot-vault-starter from 25.46.0 to 25.47.0
 - update jeap-spring-boot-tls-starter from 19.80.0 to 19.81.0
+- update jeap-truststore-maven-plugin from 3.80.0 to 3.81.0
 
 ## [42.7.0] - 2026-12-11
 
