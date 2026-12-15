@@ -1,5 +1,11 @@
 # Changelog
 
+## [42.9.0] - 2026-12-15
+
+### Changed
+
+- Update parent from 15.0.0 to 15.1.0
+
 ## [42.8.1] - 2026-12-15
 ### Changed
 - update jeap-spring-boot-starters from 25.47.0 to 25.47.1
