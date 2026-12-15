@@ -8,6 +8,7 @@
 - update jeap-opensearch-index-type from 1.79.0 to 1.80.0
 - update jeap-db-schema-publisher from 3.82.0 to 3.83.0
 - update jeap-spring-boot-roles-anywhere-starter from 3.83.0 to 3.84.0
+- update jeap-spring-boot-config-aws-starter from 19.83.0 to 19.84.0
 
 ## [42.8.1] - 2026-12-15
 ### Changed
