@@ -9,6 +9,7 @@
 - update jeap-starter from 25.47.0 to 25.47.1
 - update jeap-crypto from 11.46.0 to 11.46.1
 - update jeap-spring-boot-vault-starter from 25.47.0 to 25.47.1
+- update jeap-opensearch-searchitem-api from 3.48.0 to 3.48.1
 
 ## [42.8.0] - 2026-12-12
 
