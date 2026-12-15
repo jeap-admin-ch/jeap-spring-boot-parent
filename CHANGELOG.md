@@ -6,6 +6,7 @@
 - Update parent from 15.0.0 to 15.1.0
 - update jeap-spring-boot-tls-starter from 19.81.0 to 19.82.0
 - update jeap-opensearch-index-type from 1.79.0 to 1.80.0
+- update jeap-db-schema-publisher from 3.82.0 to 3.83.0
 
 ## [42.8.1] - 2026-12-15
 ### Changed
