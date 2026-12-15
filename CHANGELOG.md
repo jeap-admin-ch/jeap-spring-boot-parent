@@ -10,6 +10,7 @@
 - update jeap-spring-boot-roles-anywhere-starter from 3.83.0 to 3.84.0
 - update jeap-spring-boot-config-aws-starter from 19.83.0 to 19.84.0
 - update jeap-spring-boot-jwe-starter from 1.76.0 to 1.77.0
+- update jeap-spring-boot-db-rhos-starter from 19.82.0 to 19.83.0
 
 ## [42.8.1] - 2026-12-15
 ### Changed
