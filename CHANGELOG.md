@@ -11,6 +11,7 @@
 - update jeap-spring-boot-vault-starter from 25.47.0 to 25.47.1
 - update jeap-opensearch-searchitem-api from 3.48.0 to 3.48.1
 - update jeap-opensearch-client-starter from 3.48.0 to 3.48.1
+- update jeap-messaging from 19.50.0 to 19.50.1
 
 ## [42.8.0] - 2026-12-12
 
