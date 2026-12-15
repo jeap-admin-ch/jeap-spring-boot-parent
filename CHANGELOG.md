@@ -7,6 +7,8 @@
 - security-starter: the log message about a token with a non-matching audience now identifies the token (issuer, subject, client id, context, audience).
 - update jeap-spring-boot-mcp-starter from 1.19.0 to 1.19.1
 - update jeap-starter from 25.47.0 to 25.47.1
+- update jeap-crypto from 11.46.0 to 11.46.1
+- update jeap-spring-boot-vault-starter from 25.47.0 to 25.47.1
 
 ## [42.8.0] - 2026-12-12
 
