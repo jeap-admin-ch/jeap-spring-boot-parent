@@ -21,6 +21,7 @@
 - update jeap-opensearch-client-starter from 3.48.1 to 3.49.0
 - update jeap-crypto from 11.46.1 to 11.47.0
 - update jeap-spring-boot-vault-starter from 25.47.1 to 25.48.0
+- update jeap-messaging from 19.50.1 to 19.51.0
 
 ## [42.8.1] - 2026-12-15
 ### Changed
