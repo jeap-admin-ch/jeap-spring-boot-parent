@@ -5,6 +5,8 @@
 - update jeap-spring-boot-starters from 25.47.0 to 25.47.1
 - security-starter: read the client id of access tokens from the claims `client_id`, `azp` and `clientId` (in this order) instead of from `clientId` only. `JeapAuthenticationToken.getClientId()` and the log messages about tokens without an audience now also provide the client id for user tokens issued by Keycloak.
 - security-starter: the log message about a token with a non-matching audience now identifies the token (issuer, subject, client id, context, audience).
+- update jeap-spring-boot-mcp-starter from 1.19.0 to 1.19.1
+- update jeap-starter from 25.47.0 to 25.47.1
 
 ## [42.8.0] - 2026-12-12
 
