@@ -29,6 +29,7 @@
 - update jeap-reaction-observer from 11.53.1 to 11.54.0
 - update jeap-spring-modulith-error-handling-starter from 1.56.1 to 1.57.0
 - update jeap-audit from 11.50.1 to 11.51.0
+- update jeap-truststore-maven-plugin from 3.81.0 to 3.82.0
 
 ## [42.8.1] - 2026-12-15
 ### Changed
