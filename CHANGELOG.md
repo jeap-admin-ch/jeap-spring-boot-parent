@@ -1,6 +1,6 @@
 # Changelog
 
-## [42.10.0] - 2026-12-16
+## [43.0.0] - 2026-12-16
 ### Changed
 - update jeap-messaging from 19.51.0 to 19.52.0
 - The Glue serializer fails with an explanatory `IllegalStateException` instead of a `NullPointerException` if a value of
