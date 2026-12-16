@@ -8,6 +8,7 @@
 - update jeap-spring-boot-tls-starter from 19.82.0 to 19.83.0
 - update jeap-spring-boot-config-aws-starter from 19.84.0 to 19.85.0
 - update jeap-opensearch-index-type from 1.80.0 to 1.81.0
+- update jeap-spring-boot-roles-anywhere-starter from 3.84.0 to 3.85.0
 
 ## [43.0.0] - 2026-12-16
 ### Changed
