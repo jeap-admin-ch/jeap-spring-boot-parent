@@ -34,6 +34,7 @@
 - New gauge `outbox_messages_oldest_waiting_age_seconds` and `encrypted` tag value on the `jeap_messaging` send metric, see
   [Metrics](docs/metrics.md).
 - The header name `jeap_encrypted_value` is reserved.
+- update jeap-spring-modulith-error-handling-starter from 1.57.0 to 1.58.0
 
 ## [42.9.0] - 2026-12-15
 
