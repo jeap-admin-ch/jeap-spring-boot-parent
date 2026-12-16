@@ -24,6 +24,7 @@
 - update jeap-messaging-outbox from 19.0.0 to 19.1.0
 - update jeap-messaging-sequential-inbox from 22.47.0 to 22.48.0
 - update jeap-spring-boot-security-starter from 25.48.0 to 25.49.0
+- update jeap-reaction-observer from 11.55.0 to 11.56.0
 
 ## [43.0.0] - 2026-12-16
 ### Changed
