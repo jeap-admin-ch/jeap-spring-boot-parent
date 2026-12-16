@@ -13,6 +13,8 @@
 - update jeap-spring-boot-jwe-starter from 1.77.0 to 1.78.0
 - update jeap-spring-boot-starters from 25.48.0 to 25.49.0
 - update jeap-opensearch-index-type-registry-maven-plugin from 3.62.0 to 3.63.0
+- update jeap-spring-boot-mcp-starter from 1.20.0 to 1.21.0
+- update jeap-starter from 25.48.0 to 25.49.0
 
 ## [43.0.0] - 2026-12-16
 ### Changed
