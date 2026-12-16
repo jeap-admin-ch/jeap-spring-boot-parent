@@ -6,6 +6,7 @@
 - The Glue serializer fails with an explanatory `IllegalStateException` instead of a `NullPointerException` if a value of
   an encrypted message type is serialized without record headers.
 - Documented the rotation of the publisher certificate and that encryption requires record headers.
+- update jeap-server-sent-events from 13.50.0 to 13.51.0
 
 ## [42.9.0] - 2026-12-15
 
