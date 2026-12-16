@@ -35,6 +35,7 @@
   [Metrics](docs/metrics.md).
 - The header name `jeap_encrypted_value` is reserved.
 - update jeap-spring-modulith-error-handling-starter from 1.57.0 to 1.58.0
+- update jeap-audit from 11.51.0 to 11.52.0
 
 ## [42.9.0] - 2026-12-15
 
