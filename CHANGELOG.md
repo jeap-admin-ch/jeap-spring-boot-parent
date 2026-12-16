@@ -21,6 +21,7 @@
 - update jeap-spring-boot-vault-starter from 25.48.0 to 25.49.0
 - update jeap-messaging from 19.52.0 to 19.53.0
 - update jeap-server-sent-events from 13.51.0 to 13.52.0
+- update jeap-messaging-outbox from 19.0.0 to 19.1.0
 
 ## [43.0.0] - 2026-12-16
 ### Changed
