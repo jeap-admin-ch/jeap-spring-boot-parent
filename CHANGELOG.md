@@ -7,6 +7,7 @@
   an encrypted message type is serialized without record headers.
 - Documented the rotation of the publisher certificate and that encryption requires record headers.
 - update jeap-server-sent-events from 13.50.0 to 13.51.0
+- update jeap-messaging-sequential-inbox from 22.46.0 to 22.47.0
 
 ## [42.9.0] - 2026-12-15
 
