@@ -1,5 +1,12 @@
 # Changelog
 
+## [42.10.0] - 2026-12-16
+### Changed
+- update jeap-messaging from 19.51.0 to 19.52.0
+- The Glue serializer fails with an explanatory `IllegalStateException` instead of a `NullPointerException` if a value of
+  an encrypted message type is serialized without record headers.
+- Documented the rotation of the publisher certificate and that encryption requires record headers.
+
 ## [42.9.0] - 2026-12-15
 
 ### Changed
