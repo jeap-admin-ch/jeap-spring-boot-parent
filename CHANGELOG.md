@@ -1,5 +1,12 @@
 # Changelog
 
+## [43.2.0] - 2026-12-17
+### Changed
+- update jeap-crypto from 11.48.0 to 11.49.0
+- Improved the validation of Vault key references: the secret engine path and the key name may contain letters, digits, `_`, `-` and `.`, with path segments separated by a single `/`. The path and the key name are each limited to 512 characters. Other secret engine paths and key names are no longer supported, neither in the configuration nor when decrypting existing data.
+- Vault key references are now validated when they are created, e.g. from the configuration at application startup.
+- Key references and key provider ids that are not valid are no longer included in exception messages.
+
 ## [43.1.0] - 2026-12-16
 
 ### Changed
