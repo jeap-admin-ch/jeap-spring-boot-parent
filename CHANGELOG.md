@@ -9,6 +9,7 @@
 - update jeap-messaging from 19.53.0 to 19.54.0
 - update jeap-server-sent-events from 13.52.0 to 13.53.0
 - update jeap-messaging-outbox from 19.1.0 to 19.2.0
+- update jeap-messaging-sequential-inbox from 22.48.0 to 22.49.0
 
 ## [43.1.0] - 2026-12-16
 
