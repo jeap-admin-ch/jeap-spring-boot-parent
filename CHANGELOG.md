@@ -28,6 +28,7 @@
   - **Rollback:** older versions cannot read the failure reason `INVALID_RECORD`, remove it first. See
     [Upgrade and rollback](https://github.com/jeap-admin-ch/jeap-messaging-outbox/blob/main/docs/failure-handling.md#upgrade-and-rollback).
 - update jeap-spring-modulith-error-handling-starter from 1.60.0 to 1.61.0
+- update jeap-audit from 11.54.0 to 11.55.0
 
 ## [43.2.0] - 2026-12-17
 ### Changed
