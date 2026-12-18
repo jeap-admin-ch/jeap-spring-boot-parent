@@ -43,7 +43,7 @@
         <jeap-starter.version>25.49.0</jeap-starter.version>
         <jeap-db-rhos-starter.version>19.84.0</jeap-db-rhos-starter.version>
         <jeap-config-aws-starter.version>19.85.0</jeap-config-aws-starter.version>
-        <jeap-tls-starter.version>19.83.0</jeap-tls-starter.version>
+        <jeap-tls-starter.version>19.84.0</jeap-tls-starter.version>
         <jeap-messaging.version>19.54.0</jeap-messaging.version>
         <jeap-messaging-outbox.version>19.3.0</jeap-messaging-outbox.version>
         <jeap-messaging-sequential-inbox.version>22.49.0</jeap-messaging-sequential-inbox.version>
