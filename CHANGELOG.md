@@ -3,8 +3,8 @@
 ## [43.4.0] - 2026-12-18
 
 ### Changed
-
 - Update parent from 15.1.1 to 15.2.0
+- update jeap-truststore-maven-plugin from 3.83.0 to 3.84.0
 
 ## [43.3.0] - 2026-12-17
 ### Changed
