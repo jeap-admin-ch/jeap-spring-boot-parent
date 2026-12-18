@@ -24,6 +24,7 @@
 - update jeap-opensearch-searchitem-api from 3.50.0 to 3.51.0
 - update jeap-messaging from 19.54.0 to 19.55.0
 - update jeap-server-sent-events from 13.53.0 to 13.54.0
+- update jeap-messaging-outbox from 19.3.0 to 19.4.0
 
 ## [43.3.0] - 2026-12-17
 ### Changed
