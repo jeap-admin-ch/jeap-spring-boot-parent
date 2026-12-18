@@ -11,6 +11,7 @@
 - update jeap-opensearch-index-type from 1.81.0 to 1.82.0
 - update jeap-db-schema-publisher from 3.84.0 to 3.85.0
 - update jeap-spring-boot-db-rhos-starter from 19.84.0 to 19.85.0
+- update jeap-spring-boot-starters from 25.49.0 to 25.50.0
 
 ## [43.3.0] - 2026-12-17
 ### Changed
