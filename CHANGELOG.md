@@ -1,5 +1,11 @@
 # Changelog
 
+## [43.4.0] - 2026-12-18
+
+### Changed
+
+- Update parent from 15.1.1 to 15.2.0
+
 ## [43.3.0] - 2026-12-17
 ### Changed
 - update jeap-messaging-outbox from 19.2.0 to 19.3.0
