@@ -30,6 +30,8 @@
 - update jeap-reaction-observer from 11.57.0 to 11.58.0
 - update jeap-spring-modulith-error-handling-starter from 1.61.0 to 1.62.0
 - update jeap-audit from 11.55.0 to 11.56.0
+- update jeap-messaging from 19.55.0 to 19.55.1
+- Fixed flaky encryption integration tests in `jeap-messaging-confluent-schema-registry`: poll until records arrive instead of a single short poll
 
 ## [43.3.0] - 2026-12-17
 ### Changed
