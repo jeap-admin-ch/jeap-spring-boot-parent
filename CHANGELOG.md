@@ -1,5 +1,11 @@
 # Changelog
 
+## [43.5.0] - 2026-12-19
+
+### Changed
+
+- Update parent from 15.2.0 to 15.3.0
+
 ## [43.4.0] - 2026-12-18
 
 ### Changed
