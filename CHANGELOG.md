@@ -10,6 +10,7 @@
 - update jeap-db-schema-publisher from 3.85.0 to 3.86.0
 - update jeap-spring-boot-db-rhos-starter from 19.85.0 to 19.86.0
 - update jeap-spring-boot-jwe-starter from 1.79.0 to 1.80.0
+- update jeap-spring-boot-starters from 25.50.0 to 25.51.0
 
 ## [43.4.0] - 2026-12-18
 
