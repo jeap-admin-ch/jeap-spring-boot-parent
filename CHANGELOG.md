@@ -3,8 +3,8 @@
 ## [43.5.0] - 2026-12-19
 
 ### Changed
-
 - Update parent from 15.2.0 to 15.3.0
+- update jeap-spring-boot-tls-starter from 19.84.0 to 19.85.0
 
 ## [43.4.0] - 2026-12-18
 
