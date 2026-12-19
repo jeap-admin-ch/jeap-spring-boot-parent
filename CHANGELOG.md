@@ -18,6 +18,7 @@
 - update jeap-crypto from 11.50.0 to 11.51.0
 - update jeap-spring-boot-vault-starter from 25.50.0 to 25.51.0
 - update jeap-messaging from 19.55.1 to 19.56.0
+- update jeap-server-sent-events from 13.54.1 to 13.55.0
 
 ## [43.4.0] - 2026-12-18
 
