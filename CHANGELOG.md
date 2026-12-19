@@ -8,6 +8,7 @@
 - update jeap-spring-boot-config-aws-starter from 19.86.0 to 19.87.0
 - update jeap-spring-boot-roles-anywhere-starter from 3.86.0 to 3.87.0
 - update jeap-db-schema-publisher from 3.85.0 to 3.86.0
+- update jeap-spring-boot-db-rhos-starter from 19.85.0 to 19.86.0
 
 ## [43.4.0] - 2026-12-18
 
