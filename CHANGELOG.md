@@ -27,6 +27,7 @@
 - update jeap-audit from 11.56.1 to 11.57.0
 - update jeap-opensearch-index-type from 1.82.0 to 1.83.0
 - update jeap-truststore-maven-plugin from 3.84.0 to 3.85.0
+- update jeap-opensearch-searchitem-api from 3.51.0 to 3.52.0
 
 ## [43.4.0] - 2026-12-18
 
