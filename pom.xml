@@ -42,7 +42,7 @@
         <!-- jEAP Libraries -->
         <jeap-starter.version>25.51.0</jeap-starter.version>
         <jeap-db-rhos-starter.version>19.86.0</jeap-db-rhos-starter.version>
-        <jeap-config-aws-starter.version>19.87.0</jeap-config-aws-starter.version>
+        <jeap-config-aws-starter.version>19.88.0</jeap-config-aws-starter.version>
         <jeap-tls-starter.version>19.86.0</jeap-tls-starter.version>
         <jeap-messaging.version>19.56.0</jeap-messaging.version>
         <jeap-messaging-outbox.version>19.5.0</jeap-messaging-outbox.version>
