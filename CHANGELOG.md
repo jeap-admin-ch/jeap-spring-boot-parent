@@ -6,6 +6,7 @@
 - Update parent from 15.3.0 to 15.4.1
 - update jeap-opensearch-index-type from 1.83.0 to 1.84.0
 - update jeap-truststore-maven-plugin from 3.85.0 to 3.86.0
+- update jeap-spring-boot-roles-anywhere-starter from 3.87.0 to 3.88.0
 
 ## [44.0.0] - 2026-12-21
 ### Changed
