@@ -6,6 +6,7 @@
 - Update parent from 15.4.1 to 15.5.0
 - update jeap-truststore-maven-plugin from 3.86.0 to 3.87.0
 - update jeap-spring-boot-roles-anywhere-starter from 3.88.0 to 3.89.0
+- update jeap-spring-boot-tls-starter from 19.86.0 to 19.87.0
 
 ## [44.1.0] - 2026-12-21
 
