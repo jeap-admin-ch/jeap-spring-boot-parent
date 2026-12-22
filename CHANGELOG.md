@@ -1,5 +1,11 @@
 # Changelog
 
+## [44.2.0] - 2026-12-22
+
+### Changed
+
+- Update parent from 15.4.1 to 15.5.0
+
 ## [44.1.0] - 2026-12-21
 
 ### Changed
