@@ -20,6 +20,7 @@
 - update jeap-opensearch-index-type from 1.84.0 to 1.85.0
 - update jeap-opensearch-index-type-registry-maven-plugin from 3.66.0 to 3.67.0
 - update jeap-opensearch-searchitem-api from 3.53.0 to 3.54.0
+- update jeap-opensearch-client-starter from 3.53.0 to 3.54.0
 
 ## [44.1.0] - 2026-12-21
 
