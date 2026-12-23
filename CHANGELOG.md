@@ -28,6 +28,8 @@
 - update jeap-reaction-observer from 12.1.0 to 12.2.0
 - Clearer failure of the start when the URL or the client registration of the transport http is missing: it names why
   the transport is http, both settings, and `jeap.reaction.observer.enabled=false` for tests and local runs.
+- update jeap-messaging-sequential-inbox from 22.52.0 to 22.53.0
+- update jeap-spring-boot-security-starter from 25.52.0 to 25.53.1
 
 ## [44.1.0] - 2026-12-21
 
