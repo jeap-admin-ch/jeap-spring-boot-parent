@@ -15,6 +15,8 @@
 - No changes. Republished to fix a missing artifact in the previous release.
 - update jeap-open-api-publisher from 8.51.0 to 8.52.0
 - update jeap-spring-boot-security-client-starter from 25.52.0 to 25.53.1
+- update jeap-spring-boot-mcp-starter from 1.24.0 to 1.25.0
+- update jeap-starter from 25.52.0 to 25.53.1
 
 ## [44.1.0] - 2026-12-21
 
