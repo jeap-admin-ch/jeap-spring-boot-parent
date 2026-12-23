@@ -22,6 +22,7 @@
 - update jeap-opensearch-searchitem-api from 3.53.0 to 3.54.0
 - update jeap-opensearch-client-starter from 3.53.0 to 3.54.0
 - update jeap-crypto from 11.52.0 to 11.53.1
+- update jeap-messaging from 19.57.0 to 19.58.0
 
 ## [44.1.0] - 2026-12-21
 
