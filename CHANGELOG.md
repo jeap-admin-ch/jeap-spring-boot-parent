@@ -30,6 +30,7 @@
   the transport is http, both settings, and `jeap.reaction.observer.enabled=false` for tests and local runs.
 - update jeap-messaging-sequential-inbox from 22.52.0 to 22.53.0
 - update jeap-spring-boot-security-starter from 25.52.0 to 25.53.1
+- update jeap-spring-modulith-error-handling-starter from 1.64.0 to 1.65.0
 
 ## [44.1.0] - 2026-12-21
 
