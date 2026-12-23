@@ -11,6 +11,8 @@
 - update jeap-db-schema-publisher from 3.87.0 to 3.88.0
 - update jeap-spring-boot-jwe-starter from 1.81.0 to 1.82.0
 - update jeap-spring-boot-db-rhos-starter from 19.87.0 to 19.88.0
+- update jeap-spring-boot-starters from 25.52.0 to 25.53.1
+- No changes. Republished to fix a missing artifact in the previous release.
 
 ## [44.1.0] - 2026-12-21
 
