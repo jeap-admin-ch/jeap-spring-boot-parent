@@ -25,6 +25,9 @@
 - update jeap-messaging from 19.57.0 to 19.58.0
 - update jeap-messaging-outbox from 19.6.0 to 19.7.0
 - update jeap-server-sent-events from 13.56.0 to 13.57.0
+- update jeap-reaction-observer from 12.1.0 to 12.2.0
+- Clearer failure of the start when the URL or the client registration of the transport http is missing: it names why
+  the transport is http, both settings, and `jeap.reaction.observer.enabled=false` for tests and local runs.
 
 ## [44.1.0] - 2026-12-21
 
