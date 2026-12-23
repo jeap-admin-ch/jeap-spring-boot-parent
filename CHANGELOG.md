@@ -24,6 +24,7 @@
 - update jeap-crypto from 11.52.0 to 11.53.1
 - update jeap-messaging from 19.57.0 to 19.58.0
 - update jeap-messaging-outbox from 19.6.0 to 19.7.0
+- update jeap-server-sent-events from 13.56.0 to 13.57.0
 
 ## [44.1.0] - 2026-12-21
 
